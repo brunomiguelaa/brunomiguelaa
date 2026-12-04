@@ -48,19 +48,9 @@ Aqui estão alguns dos sistemas e arquiteturas que desenvolvi:
 *   **Plataforma de Gestão Nutricional:** Arquitetura web para cálculo de gasto energético integrada a bancos de dados nutricionais consolidados (TACO e TBCA).
 ---
 
-### 📈 Estatísticas do GitHub
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=brunomiguelaa&show_icons=true&theme=radical" alt="Estatísticas do Bruno" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunomiguelaa&layout=compact&theme=radical" alt="Linguagens mais usadas" />
-</p>
-
----
-
 ### 📫 Como me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brunoandrade05/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bmiguelandrade.bm@gmail.com)
 
 ---
 *Obrigado pela visita! Fique à vontade para explorar meus repositórios.*
