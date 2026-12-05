@@ -78,7 +78,7 @@ I don't just write demo code — my focus is **architecting and shipping real-wo
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=brunomiguelaa&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=brunomiguelaa&theme=tokyonight" width="95%" alt="Contribution Activity Graph" />
 </div>
 
 ---
