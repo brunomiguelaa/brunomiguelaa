@@ -65,8 +65,8 @@ I don't just write demo code — my focus is **architecting and shipping real-wo
 ### 📊 Most Used Languages & GitHub Metrics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunomiguelaa&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=brunomiguelaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=brunomiguelaa&theme=tokyonight" alt="Most Used Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=brunomiguelaa&theme=tokyonight" alt="GitHub Stats" />
 </div>
 
 <br/>
@@ -80,6 +80,7 @@ I don't just write demo code — my focus is **architecting and shipping real-wo
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=brunomiguelaa&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Activity Graph" />
 </div>
+
 ---
 
 ### 📫 Let's Connect
@@ -96,4 +97,4 @@ I don't just write demo code — my focus is **architecting and shipping real-wo
 <!-- Footer Banner -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1F6FEB,100:0D1117&height=100&section=footer" width="100%" />
-</div>p-[=
+</div>
